@@ -418,3 +418,51 @@ footer {
     font-size: 23px !important;
   }
   }
+/* B NEWS TWO COLUMN E-PAPER */
+.grid {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 0 !important;
+}
+
+.card {
+  min-width: 0 !important;
+  padding: 10px !important;
+  border: 1px solid #999 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+.card:first-child {
+  grid-column: 1 / -1 !important;
+}
+
+.card h3 {
+  font-size: 17px !important;
+  line-height: 1.5 !important;
+}
+
+.card p {
+  font-size: 14px !important;
+  line-height: 1.7 !important;
+}
+
+.card .newsimg {
+  width: 100% !important;
+  height: auto !important;
+  object-fit: contain !important;
+}
+
+@media(max-width:700px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  .card:first-child {
+    grid-column: 1 / -1 !important;
+  }
+
+  .card h3 {
+    font-size: 16px !important;
+  }
+  }
