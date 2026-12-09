@@ -858,3 +858,31 @@ body {
   padding: 15px !important;
   margin-bottom: 18px !important;
 }
+/* B NEWS DIFFERENT TELUGU FONTS */
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Telugu:wght@400;500;600;700;800&family=Ramabhadra&display=swap');
+
+/* NEWS HEADLINES */
+.card h3,
+.card h1,
+.section-head h2 {
+    font-family: 'Ramabhadra', sans-serif !important;
+    font-weight: 900 !important;
+    color: #b00000 !important;
+    line-height: 1.6 !important;
+}
+
+/* NEWS SCRIPT */
+.card p {
+    font-family: 'Noto Sans Telugu', sans-serif !important;
+    font-weight: 400 !important;
+    color: #292929 !important;
+    font-size: 18px !important;
+    line-height: 2 !important;
+}
+
+/* NEWS CATEGORY */
+.card .cat {
+    font-family: 'Ramabhadra', sans-serif !important;
+    color: #087b42 !important;
+  }
