@@ -298,3 +298,123 @@ body {
     grid-template-columns: 1fr !important;
   }
 }
+/* B NEWS TELUGU - NEWSPAPER FRONT PAGE */
+
+body {
+  background: #e9e6dd !important;
+  color: #111 !important;
+  font-family: Arial, sans-serif;
+}
+
+.masthead {
+  background: #fff !important;
+  border-bottom: 5px double #111 !important;
+  text-align: center;
+  padding: 20px 10px !important;
+}
+
+.topline {
+  background: #111 !important;
+  color: #fff !important;
+}
+
+.navinner {
+  background: #a90000 !important;
+  border-bottom: 3px solid #111;
+}
+
+.navinner a {
+  color: #fff !important;
+  font-weight: 900 !important;
+}
+
+.breaking {
+  background: #fff !important;
+  border-top: 2px solid #111 !important;
+  border-bottom: 3px double #111 !important;
+}
+
+.section {
+  background: #fff !important;
+  border: 2px solid #222 !important;
+  padding: 18px !important;
+  margin: 18px auto !important;
+  box-shadow: none !important;
+}
+
+.section-head {
+  border-bottom: 4px double #111 !important;
+  margin-bottom: 18px !important;
+}
+
+.section-head h2 {
+  color: #a00000 !important;
+  font-size: 27px !important;
+  font-weight: 900 !important;
+}
+
+.grid {
+  display: grid !important;
+  grid-template-columns: repeat(2, 1fr) !important;
+  gap: 0 !important;
+}
+
+.card {
+  background: #fff !important;
+  border: 1px solid #999 !important;
+  border-radius: 0 !important;
+  padding: 15px !important;
+  box-shadow: none !important;
+}
+
+.card:first-child {
+  grid-column: 1 / -1;
+  border-bottom: 3px double #111 !important;
+}
+
+.card h3 {
+  color: #111 !important;
+  font-size: 23px !important;
+  font-weight: 900 !important;
+  line-height: 1.6 !important;
+}
+
+.card p {
+  color: #333 !important;
+  line-height: 1.9 !important;
+}
+
+.card .newsimg {
+  width: 100% !important;
+  height: auto !important;
+  object-fit: contain !important;
+  border-radius: 0 !important;
+}
+
+.card .cat {
+  color: #a00000 !important;
+  font-weight: 900 !important;
+}
+
+footer {
+  background: #111 !important;
+  color: #fff !important;
+}
+
+@media(max-width:700px) {
+  .grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .card:first-child {
+    grid-column: auto;
+  }
+
+  .card h3 {
+    font-size: 21px !important;
+  }
+
+  .section-head h2 {
+    font-size: 23px !important;
+  }
+  }
