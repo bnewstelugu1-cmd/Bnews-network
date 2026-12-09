@@ -72,3 +72,51 @@ h1,h2,h3,p{
 }
 
   }
+
+/* B NEWS MOBILE FINAL FIX */
+@media (max-width:768px){
+
+body{
+  overflow-x:hidden!important;
+}
+
+.masthead{
+  width:100%!important;
+  max-width:100%!important;
+  overflow:hidden;
+}
+
+.brand{
+  max-width:65%;
+}
+
+.brand img{
+  max-width:100%;
+  height:auto;
+}
+
+.breaking{
+  display:flex!important;
+  width:100%!important;
+  max-width:100%!important;
+  overflow:hidden!important;
+  box-sizing:border-box;
+}
+
+.breaking strong{
+  flex:0 0 auto;
+  white-space:nowrap;
+}
+
+.ticker{
+  flex:1 1 auto;
+  min-width:0;
+  overflow:hidden!important;
+}
+
+.ticker span{
+  display:inline-block;
+  white-space:nowrap;
+}
+
+}
