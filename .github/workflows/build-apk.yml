@@ -23,8 +23,7 @@ jobs:
           gradle-version: '8.9'
 
   
-            - name: Add Android SDK to PATH
-        run: |
+                - name: Add Android SDK to PATH
           echo "/usr/local/lib/android/sdk/cmdline-tools/16.0/bin" >> $GITHUB_PATH
           echo "/usr/local/lib/android/sdk/platform-tools" >> $GITHUB_PATH
 
