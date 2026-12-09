@@ -1,0 +1,21 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isAdmin() {
+      return request.auth != null
+        && request.auth.token.email in [
+          "bnewstelugu1@gmail.com"
+        ];
+    }
+    match /news/{newsId} {
+      allow read: if true;
+      allow create: if isAdmin()
+        && request.resource.data.title is string
+        && request.resource.data.title.size() > 0
+        && request.resource.data.title.size() <= 180
+        && request.resource.data.body is string
+        && request.resource.data.category is string;
+      allow update, delete: if isAdmin();
+    }
+  }
+}
