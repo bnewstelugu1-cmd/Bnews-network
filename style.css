@@ -466,3 +466,341 @@ footer {
     font-size: 16px !important;
   }
   }
+/* ==================================
+   B NEWS NETWORK - NEWS APP DESIGN
+   WAY2NEWS INSPIRED MOBILE UI
+================================== */
+
+:root {
+  --news-red: #c90016;
+  --news-dark: #171717;
+  --news-blue: #123d78;
+  --news-bg: #f2f3f5;
+  --news-border: #e2e2e2;
+}
+
+html, body {
+  background: var(--news-bg) !important;
+  color: #171717;
+  font-family: Arial, sans-serif;
+}
+
+/* Main Header */
+header {
+  background: #ffffff !important;
+  padding: 8px !important;
+}
+
+/* Banner */
+.top-banner {
+  width: 100% !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.top-banner img {
+  width: 100% !important;
+  height: auto !important;
+  display: block !important;
+}
+
+/* Navigation */
+nav {
+  background: var(--news-red) !important;
+  overflow-x: auto !important;
+  white-space: nowrap !important;
+}
+
+.navinner {
+  display: flex !important;
+  gap: 0 !important;
+  overflow-x: auto !important;
+  white-space: nowrap !important;
+  padding: 0 !important;
+}
+
+.navinner a {
+  color: white !important;
+  padding: 14px 17px !important;
+  font-size: 16px !important;
+  font-weight: bold !important;
+  text-decoration: none !important;
+  flex-shrink: 0 !important;
+}
+
+/* Breaking News */
+.breaking {
+  background: white !important;
+  border-bottom: 2px solid #ddd !important;
+  overflow: hidden !important;
+}
+
+/* Page Background */
+main {
+  background: var(--news-bg) !important;
+  padding: 10px !important;
+}
+
+/* News Sections */
+.section {
+  background: white !important;
+  margin: 12px auto !important;
+  padding: 12px !important;
+  border: 1px solid var(--news-border) !important;
+  border-radius: 8px !important;
+  box-shadow: 0 2px 7px rgba(0,0,0,.06) !important;
+}
+
+.section-head {
+  border-bottom: 2px solid var(--news-red) !important;
+  padding: 8px 0 !important;
+  margin-bottom: 12px !important;
+}
+
+.section-head h2 {
+  color: var(--news-red) !important;
+  font-size: 22px !important;
+  font-weight: 900 !important;
+}
+
+/* News Grid */
+.grid {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 12px !important;
+}
+
+/* News Cards */
+.card {
+  width: 100% !important;
+  display: flex !important;
+  flex-direction: column !important;
+  background: #fff !important;
+  border: 1px solid var(--news-border) !important;
+  border-radius: 8px !important;
+  overflow: hidden !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  box-shadow: 0 2px 6px rgba(0,0,0,.07) !important;
+}
+
+.card img,
+.card .newsimg {
+  width: 100% !important;
+  height: auto !important;
+  max-height: 240px !important;
+  object-fit: cover !important;
+  display: block !important;
+}
+
+.card .cat {
+  color: var(--news-red) !important;
+  font-size: 13px !important;
+  font-weight: bold !important;
+  padding: 12px 12px 4px !important;
+}
+
+.card h3 {
+  color: #171717 !important;
+  font-size: 19px !important;
+  font-weight: 900 !important;
+  line-height: 1.5 !important;
+  padding: 5px 12px !important;
+  margin: 0 !important;
+}
+
+.card p {
+  color: #555 !important;
+  font-size: 15px !important;
+  line-height: 1.7 !important;
+  padding: 5px 12px !important;
+  margin: 0 !important;
+}
+
+.card .date {
+  color: #888 !important;
+  font-size: 12px !important;
+  padding: 10px 12px !important;
+}
+
+/* Video and PDF Links */
+.card a {
+  color: var(--news-blue) !important;
+  font-weight: bold !important;
+  padding: 8px 12px !important;
+}
+
+/* Share Buttons */
+.share-btn {
+  padding: 10px !important;
+  margin: 5px !important;
+  border-radius: 5px !important;
+  font-weight: bold !important;
+  text-decoration: none !important;
+}
+
+/* Hero Section */
+.hero {
+  background: white !important;
+  padding: 15px !important;
+  border-radius: 8px !important;
+}
+
+/* Footer */
+footer {
+  background: #171717 !important;
+  color: white !important;
+  padding: 20px !important;
+  text-align: center !important;
+}
+
+/* Mobile Layout */
+@media screen and (max-width: 768px) {
+
+  html, body {
+    width: 100% !important;
+    overflow-x: hidden !important;
+  }
+
+  .wrap {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding-left: 8px !important;
+    padding-right: 8px !important;
+  }
+
+  .grid {
+    display: flex !important;
+    flex-direction: column !important;
+  }
+
+  .card {
+    width: 100
+    % !important;
+display: flex !important;
+flex-direction: column !important;
+background: #fff !important;
+border: 1px solid #e2e2e2 !important;
+border-radius: 8px !important;
+overflow: hidden !important;
+padding: 0 !important;
+margin: 0 !important;
+box-shadow: 0 2px 6px rgba(0,0,0,.07) !important;
+}
+
+.card img,
+.card .newsimg {
+width: 100% !important;
+height: auto !important;
+max-height: 260px !important;
+object-fit: cover !important;
+display: block !important;
+}
+
+.card .cat {
+color: #c90016 !important;
+font-size: 13px !important;
+font-weight: bold !important;
+padding: 12px 12px 4px !important;
+}
+
+.card h3 {
+color: #171717 !important;
+font-size: 19px !important;
+font-weight: 900 !important;
+line-height: 1.5 !important;
+padding: 5px 12px !important;
+margin: 0 !important;
+}
+
+.card p {
+color: #555 !important;
+font-size: 15px !important;
+line-height: 1.7 !important;
+padding: 5px 12px !important;
+margin: 0 !important;
+}
+
+.card .date {
+color: #888 !important;
+font-size: 12px !important;
+padding: 10px 12px !important;
+}
+
+.card a {
+color: #123d78 !important;
+font-weight: bold !important;
+padding: 8px 12px !important;
+}
+
+.share-btn {
+padding: 10px !important;
+margin: 5px !important;
+border-radius: 5px !important;
+font-weight: bold !important;
+text-decoration: none !important;
+}
+
+.hero {
+background: white !important;
+padding: 15px !important;
+border-radius: 8px !important;
+}
+
+footer {
+background: #171717 !important;
+color: white !important;
+padding: 20px !important;
+text-align: center !important;
+}
+
+@media screen and (max-width: 768px) {
+html, body {
+width: 100% !important;
+overflow-x: hidden !important;
+}
+
+.wrap {
+width: 100% !important;
+max-width: 100% !important;
+padding-left: 8px !important;
+padding-right: 8px !important;
+}
+
+.grid {
+display: flex !important;
+flex-direction: column !important;
+}
+
+.card {
+width: 100% !important;
+}
+
+.card h3 {
+font-size: 19px !important;
+}
+
+.card img,
+.card .newsimg {
+max-height: 260px !important;
+object-fit: cover !important;
+}
+
+.navinner a {
+font-size: 15px !important;
+padding: 13px 14px !important;
+}
+
+.section {
+padding: 10px !important;
+margin: 10px auto !important;
+}
+
+.section-head h2 {
+font-size: 20px !important;
+}
+
+.share-btn {
+font-size: 13px !important;
+}
+    }
