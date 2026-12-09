@@ -804,3 +804,12 @@ font-size: 20px !important;
 font-size: 13px !important;
 }
     }
+/* News Image Full View */
+.card img,
+.card .newsimg {
+  width: 100% !important;
+  height: auto !important;
+  max-height: 380px !important;
+  object-fit: contain !important;
+  background: #fff !important;
+  }
