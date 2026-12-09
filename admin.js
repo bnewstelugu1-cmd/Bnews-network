@@ -6,6 +6,7 @@ import { firebaseConfig } from "./firebase-config.js";
 const ADMIN_EMAILS=["bnewstelugu1@gmail.com"];
 const CLOUDINARY_CLOUD_NAME="cmsqm8na";
 const CLOUDINARY_UPLOAD_PRESET="bnews_upload";
+const CLOUDINARY_VIDEO_PRESET="bnews_video";
 const $=id=>document.getElementById(id), status=m=>$("status").textContent=m;
 const esc=s=>String(s||"").replace(/[&<>\"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'\"':"&quot;","'":"&#39;"}[c]));
 if(firebaseConfig.apiKey==="PASTE_API_KEY"){status("Firebase config నమోదు చేయండి.");$("loginBtn").disabled=true;}
