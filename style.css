@@ -242,3 +242,59 @@ body {
     font-size: 20px;
   }
   }
+/* B NEWS NEWSPAPER FINAL FIX */
+
+.navinner {
+  display: flex !important;
+  flex-wrap: nowrap !important;
+  overflow-x: auto !important;
+  white-space: nowrap;
+}
+
+.navinner a {
+  flex: 0 0 auto;
+  padding: 13px 15px;
+}
+
+.hero {
+  display: none !important;
+}
+
+.section {
+  background: #fff !important;
+  border: 1px solid #222 !important;
+  padding: 15px !important;
+  margin-top: 18px !important;
+}
+
+.section-head {
+  border-bottom: 4px double #111 !important;
+}
+
+.section-head h2 {
+  font-size: 25px !important;
+  color: #a00000 !important;
+}
+
+.grid {
+  display: grid !important;
+  grid-template-columns: repeat(2, 1fr) !important;
+  gap: 0 !important;
+}
+
+.card {
+  border: 1px solid #aaa !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+.card h3 {
+  color: #111 !important;
+  font-weight: 900 !important;
+}
+
+@media(max-width:700px) {
+  .grid {
+    grid-template-columns: 1fr !important;
+  }
+}
