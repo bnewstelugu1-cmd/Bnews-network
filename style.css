@@ -813,3 +813,48 @@ font-size: 13px !important;
   object-fit: contain !important;
   background: #fff !important;
   }
+/* B NEWS TELUGU COLORFUL DESIGN */
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Telugu:wght@400;500;600;700;800;900&display=swap');
+
+body {
+  font-family: 'Noto Sans Telugu', sans-serif !important;
+}
+
+/* NEWS HEADLINES */
+.card h3 {
+  color: #c00000 !important;
+  font-weight: 900 !important;
+  font-size: 23px !important;
+  line-height: 1.6 !important;
+}
+
+/* SECTION HEADINGS */
+.section-head h2 {
+  background: linear-gradient(90deg, #c00000, #ff6b00, #d4a017);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 900 !important;
+}
+
+/* NEWS CATEGORY */
+.card .cat {
+  color: #087b42 !important;
+  font-weight: 900 !important;
+}
+
+/* NEWS DESCRIPTION */
+.card p {
+  color: #333333 !important;
+  font-size: 17px !important;
+  line-height: 1.8 !important;
+}
+
+/* NEWS CARD */
+.card {
+  border: 1px solid #dddddd !important;
+  border-radius: 12px !important;
+  background: #ffffff !important;
+  padding: 15px !important;
+  margin-bottom: 18px !important;
+}
