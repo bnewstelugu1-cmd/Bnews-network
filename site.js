@@ -19,7 +19,10 @@ function shareBar(p, id) {
   const url = storyUrl(id);
   const text = p.title + " - B NEWS NETWORK";
   return `
-    <div class="sharebar">
+    <button class="share-btn news-pdf" type="button"
+data-news-id="${esc(id)}">
+✂️ NEWS CUTTING – PDF
+</button><div class="sharebar">
       <a class="share-btn share-wa" target="_blank" rel="noopener"
         href="https://wa.me/?text=${encodeURIComponent(text + " " + url)}">WhatsApp</a>
       <a class="share-btn share-fb" target="_blank" rel="noopener"
