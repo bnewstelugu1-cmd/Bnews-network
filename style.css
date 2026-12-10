@@ -886,3 +886,28 @@ body {
     font-family: 'Ramabhadra', sans-serif !important;
     color: #087b42 !important;
   }
+/* B NEWS BLUE THEME */
+
+.navinner {
+  background: #06458c !important;
+}
+
+.navinner a {
+  color: #ffffff !important;
+  font-weight: 900 !important;
+}
+
+.card h3 {
+  background: #0756a5 !important;
+  color: #ffffff !important;
+  padding: 14px !important;
+  border-radius: 6px !important;
+  font-weight: 900 !important;
+  line-height: 1.7 !important;
+}
+
+.section-head h2 {
+  background: #0756a5 !important;
+  color: #ffffff !important;
+  padding: 10px !important;
+}
