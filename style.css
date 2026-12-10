@@ -1024,3 +1024,16 @@ body:has(.card:only-child) #newsGrid {
   line-height: 1.9 !important;
   text-align: justify !important;
   }
+/* NEWS CONTENT SMALL FONT */
+
+.card p {
+  font-size: 14px !important;
+  line-height: 1.8 !important;
+  font-weight: 400 !important;
+  letter-spacing: 0 !important;
+}
+
+/* Headline size */
+.card h3 {
+  font-size: 21px !important;
+}
