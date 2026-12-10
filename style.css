@@ -911,3 +911,52 @@ body {
   color: #ffffff !important;
   padding: 10px !important;
 }
+/* B NEWS YELLOW NEWS THEME */
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Telugu:wght@400;500;600;700;800;900&family=Ramabhadra&display=swap');
+
+/* Full News Background */
+.card {
+  background: #fff9d9 !important;
+  border: 2px solid #e5b800 !important;
+  border-radius: 12px !important;
+  padding: 15px !important;
+}
+
+/* News Headline */
+.card h3 {
+  font-family: 'Ramabhadra', sans-serif !important;
+  background: #ffdf35 !important;
+  color: #092d55 !important;
+  font-size: 23px !important;
+  font-weight: 900 !important;
+  line-height: 1.7 !important;
+  padding: 15px !important;
+  border-radius: 8px !important;
+}
+
+/* Full News Script */
+.card p {
+  font-family: 'Noto Sans Telugu', sans-serif !important;
+  background: #fff9d9 !important;
+  color: #242424 !important;
+  font-size: 18px !important;
+  font-weight: 500 !important;
+  line-height: 2 !important;
+  padding: 12px !important;
+}
+
+/* Category */
+.card .cat {
+  color: #087b42 !important;
+  font-family: 'Ramabhadra', sans-serif !important;
+  font-size: 17px !important;
+}
+
+/* Section Heading */
+.section-head h2 {
+  background: #ffdf35 !important;
+  color: #092d55 !important;
+  padding: 12px !important;
+  border-radius: 6px !important;
+}
