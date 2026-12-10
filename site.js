@@ -32,7 +32,11 @@ function card(p) {
   return `<article class="card">
     ${p.imageUrl ? `<img class="newsimg" src="${esc(p.imageUrl)}" alt="">` : ""}
     <span class="cat">${esc(p.category)}</span>
-    <h3>${esc(p.title)}</h3>
+    <h3>
+  <a class="story-link" href="${esc(storyUrl(p.id))}">
+    ${esc(p.title)}
+  </a>
+</h3>
     <p>${esc(p.body)}</p>
     ${p.videoUrl ? `<a target="_blank" rel="noopener" href="${esc(p.videoUrl)}">వీడియో చూడండి</a>` : ""}
     ${p.pdfUrl ? `<a target="_blank" rel="noopener" href="${esc(p.pdfUrl)}">ఈ-పేపర్ చదవండి</a>` : ""}
