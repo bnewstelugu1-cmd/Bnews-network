@@ -975,3 +975,18 @@ body {
 .card h3 {
   font-size: 23px !important;
   }
+/* REMOVE EMPTY YELLOW HEADING BAR */
+
+.section-head h2 {
+  background: transparent !important;
+  color: #0756a5 !important;
+  -webkit-text-fill-color: #0756a5 !important;
+  padding: 8px 0 !important;
+  border-radius: 0 !important;
+  font-size: 23px !important;
+}
+
+.section-head {
+  background: transparent !important;
+  min-height: auto !important;
+  }
