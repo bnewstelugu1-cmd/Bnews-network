@@ -1105,3 +1105,34 @@ body:has(.card:only-child) #newsGrid {
     transform: scale(1.10);
   }
 }
+/* B NEWS CINEMATIC NEWS CARD */
+
+.card {
+  animation: newsCardIn 0.8s ease both;
+  border-radius: 12px !important;
+  overflow: hidden;
+  box-shadow: 0 5px 18px rgba(0,0,0,0.16);
+}
+
+@keyframes newsCardIn {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.card img {
+  transition: transform 0.8s ease;
+}
+
+.card:hover img {
+  transform: scale(1.06);
+}
+
+.card:hover {
+  box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+}
