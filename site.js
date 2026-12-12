@@ -65,42 +65,159 @@ document.addEventListener("click", async e => {
       return;
     }
 
-    win.document.write(`
-      <html>
-      <head>
-        <meta charset="UTF-8">
-        <title>B NEWS - News Cutting</title>
-        <style>
-          body {
-            font-family: sans-serif;
-            padding: 25px;
-            color: #222;
-          }
-          img {
-            max-width: 100%;
-            height: auto;
-          }
-          h3 {
-            background: #ffdf35;
-            color: #123d70;
-            padding: 15px;
-            font-size: 24px;
-          }
-          p {
-            font-size: 17px;
-            line-height: 1.8;
-          }
-          @media print {
-            body { padding: 10px; }
-          }
-        </style>
-      </head>
-      <body>
-        <h2>B NEWS NETWORK</h2>
-        ${copy.innerHTML}
-      </body>
-      </html>
-    `);
+  win.document.write(`
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>B NEWS NETWORK - News Cutting</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Telugu:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+@page {
+  size: A4;
+  margin: 12mm;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Noto Sans Telugu", sans-serif;
+  color: #222;
+  padding: 15px;
+  background: white;
+}
+
+.paper {
+  border: 3px solid #123f78;
+  padding: 15px;
+}
+
+.header {
+  text-align: center;
+  border-bottom: 4px solid #bd1524;
+  padding-bottom: 12px;
+  margin-bottom: 18px;
+}
+
+.header h1 {
+  color: #123f78;
+  font-size: 28px;
+  margin: 0;
+  font-weight: 800;
+}
+
+.header p {
+  margin: 5px 0 0;
+  font-size: 12px;
+}
+
+.newsimg {
+  width: 100%;
+  height: auto;
+  max-height: 350px;
+  object-fit: contain;
+}
+
+.cat {
+  display: block;
+  color: #087447;
+  font-size: 14px;
+  font-weight: 700;
+  margin: 12px 0;
+}
+
+h3 {
+  background: #ffdf35;
+  color: #123d70;
+  padding: 14px;
+  border-radius: 8px;
+  font-size: 21px;
+  line-height: 1.6;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+h3 a {
+  color: #123d70;
+  text-decoration: none;
+}
+
+.story p {
+  font-size: 14px;
+  line-height: 1.9;
+  text-align: justify;
+}
+
+.date {
+  color: #777;
+  font-size: 11px;
+  margin-top: 15px;
+}
+
+.footer {
+  border-top: 2px solid #123f78;
+  margin-top: 20px;
+  padding-top: 10px;
+  text-align: center;
+  font-size: 12px;
+}
+
+.download {
+  text-align: center;
+  margin: 15px;
+}
+
+.download button {
+  background: #123f78;
+  color: white;
+  border: 0;
+  padding: 12px 22px;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+@media print {
+  body { padding: 0; }
+  .download { display: none; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="paper">
+
+<div class="header">
+<h1>B NEWS NETWORK</h1>
+<p>నిజం • నిష్పక్షపాతం • ప్రజల కోసం</p>
+</div>
+
+<div class="story">
+${copy.innerHTML}
+</div>
+
+<div class="footer">
+B NEWS NETWORK • తాజా వార్తలు
+</div>
+
+</div>
+
+<div class="download">
+<button onclick="window.print()">PDF DOWNLOAD</button>
+<p>Save as PDF ఎంపిక చేసుకోండి.</p>
+</div>
+
+</body>
+</html>
+`);
+
+win.document.close();
+win.focus();
 
     win.document.close();
     win.onload = () => win.print();
