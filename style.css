@@ -1089,23 +1089,19 @@ body:has(.card:only-child) #newsGrid {
     animation: none !important;
   }
 }
-/* B NEWS VERTICAL FLIP */
+/* B NEWS ZOOM IN OUT ANIMATION */
 
 .top-banner img {
-  animation: bnewsVerticalFlip 6s ease-in-out infinite !important;
-  transform-origin: center;
+  animation: bnewsZoom 6s ease-in-out infinite alternate !important;
+  transform-origin: center center;
 }
 
-@keyframes bnewsVerticalFlip {
-  0%, 20% {
-    transform: rotateX(0deg);
-  }
-
-  50%, 70% {
-    transform: rotateX(180deg);
+@keyframes bnewsZoom {
+  0% {
+    transform: scale(0.90);
   }
 
   100% {
-    transform: rotateX(360deg);
+    transform: scale(1.10);
   }
 }
