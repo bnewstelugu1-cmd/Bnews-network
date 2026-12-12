@@ -1177,3 +1177,24 @@ body:has(.card:only-child) #newsGrid {
   font-family: 'Hind Guntur', sans-serif !important;
   font-size: 12px !important;
 }
+/* B NEWS REDUCE NEWS SPACING */
+
+#newsGrid .card:only-child p {
+  font-size: 13px !important;
+  line-height: 1.5 !important;
+  margin-top: 5px !important;
+  margin-bottom: 8px !important;
+  padding: 0 !important;
+  letter-spacing: 0 !important;
+  word-spacing: 0 !important;
+}
+
+#newsGrid .card:only-child h3 {
+  margin-top: 6px !important;
+  margin-bottom: 8px !important;
+  line-height: 1.4 !important;
+}
+
+#newsGrid .card:only-child {
+  padding: 10px !important;
+}
