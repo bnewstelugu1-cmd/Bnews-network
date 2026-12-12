@@ -49,7 +49,63 @@ function card(p) {
 }
 
 document.addEventListener("click", async e => {
-  const btn = e.target.closest(".share-copy");
+  const pdfBtn = e.target.closest(".news-pdf");
+
+  if (pdfBtn) {
+    const article = pdfBtn.closest(".card");
+    if (!article) return;
+
+    const copy = article.cloneNode(true);
+    copy.querySelector(".news-pdf")?.remove();
+    copy.querySelector(".sharebar")?.remove();
+
+    const win = window.open("", "_blank");
+    if (!win) {
+      alert("Popup అనుమతించండి");
+      return;
+    }
+
+    win.document.write(`
+      <html>
+      <head>
+        <meta charset="UTF-8">
+        <title>B NEWS - News Cutting</title>
+        <style>
+          body {
+            font-family: sans-serif;
+            padding: 25px;
+            color: #222;
+          }
+          img {
+            max-width: 100%;
+            height: auto;
+          }
+          h3 {
+            background: #ffdf35;
+            color: #123d70;
+            padding: 15px;
+            font-size: 24px;
+          }
+          p {
+            font-size: 17px;
+            line-height: 1.8;
+          }
+          @media print {
+            body { padding: 10px; }
+          }
+        </style>
+      </head>
+      <body>
+        <h2>B NEWS NETWORK</h2>
+        ${copy.innerHTML}
+      </body>
+      </html>
+    `);
+
+    win.document.close();
+    win.onload = () => win.print();
+    return;
+  }  const btn = e.target.closest(".share-copy");
   if (!btn) return;
 
   const url = btn.dataset.shareUrl;
