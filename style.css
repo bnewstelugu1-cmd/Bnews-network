@@ -1089,27 +1089,27 @@ body:has(.card:only-child) #newsGrid {
     animation: none !important;
   }
 }
-/* B NEWS DOUBLE FLIP ANIMATION */
+/* B NEWS LEFT TO RIGHT + TOP TO BOTTOM FLIP */
 
 .top-banner img {
-  animation: bnewsDoubleFlip 8s ease-in-out infinite !important;
-  backface-visibility: visible;
+  animation: bnewsFlipCorrect 8s ease-in-out infinite !important;
+  transform-origin: center;
 }
 
-@keyframes bnewsDoubleFlip {
-  0%, 15% {
-    transform: scaleX(1) scaleY(1);
+@keyframes bnewsFlipCorrect {
+  0%, 10% {
+    transform: rotateY(0deg);
   }
 
-  35%, 50% {
-    transform: scaleX(-1) scaleY(1);
+  35%, 45% {
+    transform: rotateY(-180deg);
   }
 
-  70%, 85% {
-    transform: scaleX(-1) scaleY(-1);
+  70%, 80% {
+    transform: rotateY(-180deg) rotateX(-180deg);
   }
 
   100% {
-    transform: scaleX(1) scaleY(1);
+    transform: rotateY(0deg) rotateX(0deg);
   }
 }
