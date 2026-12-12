@@ -1198,3 +1198,14 @@ body:has(.card:only-child) #newsGrid {
 #newsGrid .card:only-child {
   padding: 10px !important;
 }
+/* B NEWS HEADLINE NEW FONT */
+
+#newsGrid .card h3,
+#newsGrid .card h1 {
+  font-family: 'Hind Guntur', sans-serif !important;
+  font-size: 19px !important;
+  font-weight: 700 !important;
+  line-height: 1.5 !important;
+  color: #073b83 !important;
+  letter-spacing: 0 !important;
+}
