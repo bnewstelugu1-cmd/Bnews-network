@@ -1037,3 +1037,55 @@ body:has(.card:only-child) #newsGrid {
 .card h3 {
   font-size: 21px !important;
 }
+/* B NEWS CINEMATIC TOP BANNER */
+
+.top-banner {
+  position: relative !important;
+  overflow: hidden !important;
+  border-radius: 12px !important;
+  background: #071b38 !important;
+  box-shadow: 0 5px 22px rgba(0,0,0,.35) !important;
+}
+
+.top-banner img {
+  display: block !important;
+  width: 100% !important;
+  height: auto !important;
+  transform-origin: center center;
+  animation: bnewsZoom 12s ease-in-out infinite alternate;
+}
+
+.top-banner::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 45%;
+  height: 100%;
+  pointer-events: none;
+  background: linear-gradient(
+    110deg,
+    transparent,
+    rgba(255,255,255,.45),
+    rgba(255,215,0,.25),
+    transparent
+  );
+  animation: bnewsLight 6s ease-in-out infinite;
+}
+
+@keyframes bnewsZoom {
+  from { transform: scale(1); }
+  to { transform: scale(1.08); }
+}
+
+@keyframes bnewsLight {
+  0% { left: -100%; }
+  55%, 100% { left: 150%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .top-banner img,
+  .top-banner::after {
+    animation: none !important;
+  }
+}
