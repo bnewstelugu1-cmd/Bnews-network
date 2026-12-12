@@ -1156,3 +1156,24 @@ body:has(.card:only-child) #newsGrid {
 #newsGrid .card:only-child {
   padding: 14px !important;
 }
+/* B NEWS SMALL TELUGU FONT */
+
+#newsGrid .card h3,
+#newsGrid .card h1 {
+  font-family: 'Hind Guntur', sans-serif !important;
+  font-size: 18px !important;
+  line-height: 1.5 !important;
+  font-weight: 600 !important;
+}
+
+#newsGrid .card p {
+  font-family: 'Hind Guntur', sans-serif !important;
+  font-size: 13px !important;
+  line-height: 1.8 !important;
+  font-weight: 400 !important;
+}
+
+#newsGrid .card .cat {
+  font-family: 'Hind Guntur', sans-serif !important;
+  font-size: 12px !important;
+}
