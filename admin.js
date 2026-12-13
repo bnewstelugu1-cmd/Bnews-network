@@ -79,6 +79,7 @@ if (firebaseConfig.apiKey === "PASTE_API_KEY") {
       $("who").textContent = user.email;
       status("Admin Login అయింది.");
       await loadPosts();
+      await loadLiveSettings();
     }
   });
 
@@ -222,4 +223,35 @@ if (firebaseConfig.apiKey === "PASTE_API_KEY") {
 
     }
   };
-}
+  // B NEWS LIVE TV ADMIN SETTINGS
+  const liveSettingsRef = doc(db, "settings", "liveTv");
+
+  async function loadLiveSettings() {
+    try {
+      const snap = await getDoc(liveSettingsRef);
+      const data = snap.exists() ? snap.data() : {};
+
+      $("liveUrl").value = data.liveUrl || "";
+      $("liveLogo").value = data.logoUrl || "";
+      $("breakingText").value = data.tickerText || "";
+      $("liveEnabled").checked = data.enabled === true;
+    } catch (e) {
+      status("LIVE Settings Error: " + e.message);
+    }
+  }
+
+  $("saveLiveBtn").onclick = async () => {
+    try {
+      await setDoc(liveSettingsRef, {
+        liveUrl: $("liveUrl").value.trim(),
+        logoUrl: $("liveLogo").value.trim(),
+        tickerText: $("breakingText").value.trim(),
+        enabled: $("liveEnabled").checked,
+        updatedAt: serverTimestamp()
+      });
+
+      status("B NEWS LIVE TV Settings సేవ్ అయ్యాయి.");
+    } catch (e) {
+      status("LIVE Save Error: " + e.message);
+    }
+  };}
