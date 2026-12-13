@@ -8,6 +8,8 @@ import {
 
 import {
   getFirestore,
+  getDoc,
+  setDoc,
   collection,
   addDoc,
   getDocs,
