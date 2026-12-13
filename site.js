@@ -304,4 +304,36 @@ try {
 } catch (e) {
   $("newsGrid").innerHTML =
     `<div class="notice">${esc(e.message)}<br>వెబ్‌సైట్ Admin/Developer Firebase సెటప్ పూర్తి చేయాలి.</div>`;
+}// B NEWS LIVE TV PUBLIC SETTINGS
+try {
+  const liveRef = doc(db, "settings", "liveTv");
+  const liveSnap = await getDoc(liveRef);
+
+  if (liveSnap.exists()) {
+    const live = liveSnap.data();
+
+    if (live.tickerText) {
+      $("tickerText").textContent = live.tickerText;
+    }
+
+    const player = document.querySelector(".live-player iframe");
+
+    if (player && live.enabled && live.liveUrl) {
+      let videoId = "";
+
+      if (live.liveUrl.includes("youtu.be/")) {
+        videoId = live.liveUrl.split("youtu.be/")[1].split("?")[0];
+      } else if (live.liveUrl.includes("youtube.com/watch")) {
+        videoId = new URL(live.liveUrl).searchParams.get("v");
+      } else if (live.liveUrl.includes("youtube.com/live/")) {
+        videoId = live.liveUrl.split("/live/")[1].split("?")[0];
+      }
+
+      if (videoId) {
+        player.src = "https://www.youtube.com/embed/" + videoId + "?autoplay=1&mute=1&playsinline=1";
+      }
+    }
+  }
+} catch (error) {
+  console.error("LIVE TV Settings:", error);
 }
