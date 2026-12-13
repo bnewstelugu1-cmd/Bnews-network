@@ -5,5 +5,26 @@
 <section id="loginPanel" class="form"><label>Admin Email<input id="email" type="email" autocomplete="username" required></label><label>Password<input id="password" type="password" autocomplete="current-password" required></label><button id="loginBtn" class="cta">Login</button></section>
 <section id="editor" hidden><div class="row"><b id="who"></b><button id="logoutBtn" class="admin-link">Logout</button></div>
 <form id="postForm" class="form"><label>వార్త శీర్షిక / Headline<input id="title" required maxlength="180"></label><label>వార్త వివరాలు<textarea id="body" rows="6" required></textarea></label><label>విభాగం<select id="category"><option>ములుగు</option><option>తెలంగాణ</option><option>భూపాలపల్లి</option><option>రాజకీయాలు</option><option>జాతీయ వార్తలు</option><option>క్రైమ్</option><option>సినిమా</option><option>వీడియోలు</option><option>ఈ-పేపర్</option></select></label><label>ఫోటో (ఐచ్ఛికం)<input id="photo" type="file" accept="image/*"></label><label>YouTube / Video URL (ఐచ్ఛికం)<input id="videoUrl" type="url" placeholder="https://..."></label><label>వీడియో ఫైల్ (MP4)<input id="videoFile" type="file" accept="video/mp4,video/*"></label><label>ఈ-పేపర్ PDF URL (ఐచ్ఛికం)<input id="pdfUrl" type="url" placeholder="https://..."></label><button class="cta" type="submit">వార్తను ప్రచురించండి</button></form>
-<h2>ప్రచురించిన వార్తలు</h2><div id="adminList"></div></section></main>
+<div class="form" id="liveTvSettings">
+  <h2>🔴 B NEWS LIVE TV SETTINGS</h2>
+
+  <label>YouTube LIVE URL
+    <input id="liveUrl" type="url" placeholder="YouTube Live Link">
+  </label>
+
+  <label>Breaking News
+    <textarea id="breakingText" rows="3" placeholder="బ్రేకింగ్ న్యూస్ టైప్ చేయండి"></textarea>
+  </label>
+
+  <label>LIVE Logo URL
+    <input id="liveLogo" type="url" placeholder="Logo Image URL">
+  </label>
+
+  <label>
+    <input id="liveEnabled" type="checkbox">
+    LIVE ON చేయండి
+  </label>
+
+  <button type="button" id="saveLiveBtn">SAVE LIVE SETTINGS</button>
+</div><h2>ప్రచురించిన వార్తలు</h2><div id="adminList"></div></section></main>
 <script type="module" src="admin.js"></script></body></html>
