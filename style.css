@@ -1368,3 +1368,27 @@ gap: 0 !important;
     padding-bottom: 85px !important;
   }
 }
+/* B NEWS BOTTOM MENU FINAL DESIGN */
+
+@media (max-width: 768px) {
+  .mobile-bottom-nav {
+    background: #ffffff !important;
+    border-top: 3px solid #d71920 !important;
+    box-shadow: 0 -3px 15px rgba(0,0,0,.15) !important;
+    height: 70px !important;
+  }
+
+  .mobile-nav-item {
+    color: #064b8e !important;
+  }
+
+  .mobile-nav-item span {
+    font-size: 25px !important;
+  }
+
+  .mobile-nav-item small {
+    color: #172b45 !important;
+    font-size: 12px !important;
+    font-weight: 800 !important;
+  }
+    }
