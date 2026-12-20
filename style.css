@@ -1425,3 +1425,22 @@ gap: 0 !important;
     border-radius: 12px !important;
   }
 }
+/* B NEWS SINGLE NEWS FULL WIDTH FIX */
+@media (max-width: 768px) {
+  #newsGrid .card:only-child {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 12px !important;
+    box-sizing: border-box !important;
+  }
+
+  #newsGrid .card:only-child .newsimg {
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+    max-width: 100% !important;
+    object-fit: contain !important;
+    margin: 0 auto 12px !important;
+  }
+}
