@@ -1411,3 +1411,17 @@ gap: 0 !important;
     line-height: 18px !important;
   }
 }
+/* B NEWS MOBILE LARGE NEWS PHOTOS */
+@media (max-width: 768px) {
+  .card {
+    grid-template-columns: 160px minmax(0, 1fr) !important;
+    gap: 10px !important;
+  }
+
+  .card .newsimg {
+    width: 160px !important;
+    height: 160px !important;
+    object-fit: cover !important;
+    border-radius: 12px !important;
+  }
+}
