@@ -296,10 +296,25 @@ try {
       ? vids.map(card).join("")
       : "వీడియో వార్తలు త్వరలో.";
 
-    const pdfs = posts.filter(p => p.pdfUrl);
-    $("epaperList").innerHTML = pdfs.length
-      ? pdfs.map(card).join("")
-      : "ఈ-పేపర్ సంచికలు త్వరలో.";
+  const pdfs = posts.filter(p => p.pdfUrl);
+
+$("epaperList").innerHTML = pdfs.length
+  ? pdfs.map(p => `
+    <article class="epaper-front">
+      <h2>📰 B NEWS TELUGU – రోజువారీ ఈ-పేపర్</h2>
+      <h3>${esc(p.title || "నేటి వార్తా పత్రిక")}</h3>
+      <p>${esc(p.createdAt?.toDate?.().toLocaleDateString("te-IN") || "")}</p>
+      <iframe
+        src="${esc(p.pdfUrl)}"
+        title="B NEWS E PAPER"
+        style="width:100%;height:650px;border:1px solid #ddd">
+      </iframe>
+      <a href="${esc(p.pdfUrl)}" target="_blank" rel="noopener">
+        📥 పూర్తి ఈ-పేపర్ చూడండి / PDF డౌన్‌లోడ్
+      </a>
+    </article>
+  `).join("")
+  : "ఈ-పేపర్ సంచికలు త్వరలో.";
   }
 } catch (e) {
   $("newsGrid").innerHTML =
