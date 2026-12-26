@@ -1444,3 +1444,76 @@ gap: 0 !important;
     margin: 0 auto 12px !important;
   }
 }
+/* B NEWS DAILY E-PAPER NEWSPAPER DESIGN */
+.epaper-front {
+  width: 100%;
+  background: #fff;
+  color: #111;
+  border: 3px solid #173b82;
+  padding: 14px;
+  margin: 18px 0;
+  box-sizing: border-box;
+  box-shadow: 0 4px 15px #0002;
+  font-family: serif;
+}
+
+.epaper-front h2 {
+  background: #173b82;
+  color: #fff;
+  text-align: center;
+  padding: 12px 5px;
+  font-size: 22px;
+  font-weight: 900;
+  margin: 0 0 10px;
+}
+
+.epaper-front h3 {
+  color: #b00000;
+  text-align: center;
+  font-size: 23px;
+  line-height: 1.5;
+  margin: 10px 0;
+}
+
+.epaper-front p {
+  text-align: center;
+  color: #555;
+  font-size: 14px;
+  border-bottom: 2px solid #173b82;
+  padding-bottom: 10px;
+}
+
+.epaper-front iframe {
+  display: block;
+  width: 100%;
+  min-height: 650px;
+  border: 1px solid #bbb;
+  background: #fff;
+}
+
+.epaper-front a {
+  display: block;
+  background: #d90000;
+  color: #fff;
+  text-align: center;
+  padding: 14px;
+  margin-top: 12px;
+  border-radius: 5px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+@media(max-width:600px) {
+  .epaper-front {
+    padding: 7px;
+  }
+  .epaper-front h2 {
+    font-size: 18px;
+  }
+  .epaper-front h3 {
+    font-size: 19px;
+  }
+  .epaper-front iframe {
+    min-height: 520px;
+  }
+}
