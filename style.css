@@ -1517,3 +1517,29 @@ gap: 0 !important;
     min-height: 520px;
   }
 }
+/* B NEWS MOBILE NEWS CARD FIX */
+@media (max-width: 768px) {
+  .card:not(:has(.newsimg)) {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  .card:not(:has(.newsimg)) .cat,
+  .card:not(:has(.newsimg)) h3,
+  .card:not(:has(.newsimg)) p,
+  .card:not(:has(.newsimg)) .date,
+  .card:not(:has(.newsimg)) .sharebar {
+    grid-column: auto !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  #newsGrid .card {
+    max-width: 100% !important;
+  }
+}
+
+body {
+  padding-bottom: 100px !important;
+}
