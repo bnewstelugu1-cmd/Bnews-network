@@ -247,7 +247,7 @@ try {
   }
 
   const app = initializeApp(firebaseConfig);
-  const db = getFirestore(app);
+ db = getFirestore(app);
 
   const q = query(collection(db, "news"), orderBy("createdAt", "desc"), limit(60));
   const snap = await getDocs(q);
