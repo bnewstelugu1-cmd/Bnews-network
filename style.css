@@ -1613,3 +1613,17 @@ body {
   z-index: 10;
   pointer-events: none;
 }
+.live-player {
+  position: relative;
+}
+
+.live-logo-overlay {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 65px;
+  height: 65px;
+  object-fit: contain;
+  z-index: 10;
+  pointer-events: none;
+}
