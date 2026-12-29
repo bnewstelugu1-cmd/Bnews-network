@@ -3,7 +3,7 @@ import { getFirestore, collection, getDocs, query, orderBy, limit, doc, getDoc }
 import { firebaseConfig } from "./firebase-config.js";
 
 const $ = id => document.getElementById(id);
-
+let db;
 $("today").textContent = new Date().toLocaleDateString("te-IN");
 $("year").textContent = new Date().getFullYear();
 
